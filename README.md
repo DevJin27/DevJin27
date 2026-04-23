@@ -1,11 +1,5 @@
 # DevJin27
 
-<div align="right">
-  <a href="https://github.com/DevJin27">
-    <img src="https://gifdb.com/images/high/coding-animated-laptop-flow-stream-ja04010rm5o68zfk.gif" alt="DevJin27" width="320"/>
-  </a>
-</div>
-
 Hi — I'm Dev Jindal (DevJin27).  
 I'm passionate about building intelligent, reliable systems and learning continuously — from algorithms and systems to ML and full‑stack apps.
 
